@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABRIZ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<div id="header"></div>
+
+<script>
+    fetch('header.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('header').innerHTML = data;
+        });
+</script>
+
+ <section>
+        <welcometext>
+        
+        <leftheader>
+            Sights
+        </leftheader>
+        <div class="introtext" >
+            <div class="carousel" >
+    <div class="sight active ">
+        <h3>Tabriz Historic Bazaar Complex</h3>
+        <ul>
+            <li>What it is: One of the oldest and largest covered bazaars...</li>
+            <li>Why it's famous: Persian architecture, carpets, spices...</li>
+            <li>Best time to visit: Spring or Autumn</li>
+        </ul>
+    </div>
+    <div class="sight">
+        <h3>Blue Mosque (Masjed-e Kabud)</h3>
+        <ul>
+            <li>What it is: A stunning 15th-century mosque...</li>
+            <li>Why it's famous: Its vibrant blue tiles...</li>
+            <li>Best time to visit: Spring or Autumn</li>
+        </ul>
+    </div>
+    <div class="sight">
+        <h3>Elgoli (Shahgoli) Park</h3>
+        <ul>
+            <li>What it is: A beautiful urban park...</li>
+            <li>Why it's famous: Its green spaces...</li>
+            <li>Best time to visit: Spring or Autumn</li>
+        </ul>
+    </div>
+    <div class="sight">
+        <h3>Kandovan Village</h3>
+        <ul>
+            <li>What it is: A traditional cave village...</li>
+            <li>Why it's famous: Its distinctive underground dwellings...</li>
+            <li>Best time to visit: Spring or Autumn</li>
+        </ul>
+    </div>
+    <button onclick="changeSlide(-1)">◀</button>
+    <button onclick="changeSlide(1)">▶</button>
+</div>
+</div>
+        </welcometext>
+        
+
+
+        <p>
+            <img src="/images/Copilot_20260407_170759.png" alt="Grand Bazaar of Tabriz" width="750px" height="auto">
+        </p>
+    </section>
+    
+<script src="carousel.js"></script>
+
+<div id="footer"></div>
+<script>
+    fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer').innerHTML = data;
+        });
+</script>

@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+header {
+    background-color: rgb(0 99 123);
+     display: flex; flex-direction: row;
+     position: fixed;
+      top: 0;
+    width: 100%;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 60px;
+}
+
+.headerimage {
+    background-color: rgb(0 99 123);
+   width: 2900px; height: 50%;
+    padding: 1rem;
+    
+}
+
+.links {
+    background-color: rgb(0 99 123);
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding-right: 3rem;
+
+}
+
+.links a {
+    text-decoration: none;
+    color: rgb(206, 200, 200);
+    font-size: 20px;
+    
+}
+
+.headerimage {
+    background-color: rgb(0 99 123);
+   
+}
+
+section {
+    background-color: rgb(206, 200, 200);
+    display: flex;
+    flex-direction: row;
+   justify-content: center;
+    
+    gap: px;
+    padding: 5rem;
+        padding-top: 250px;
+        padding-bottom: 300px;
+
+   
+}
+
+
+
+leftheader {
+    font-size: 40px;
+    font-family: 'times new roman', times, serif;
+    font-style: bold;
+    color: rgb(0 99 123);
+    padding-bottom: 1rem;
+}
+
+  .introtext {
+    font-size: 20px;
+    font-family: 'times new roman', times, serif;
+    color: rgb(0, 0, 0);
+    width: 100%;
+  }
+
+  welcometext {
+   border: 5px solid rgba(71, 67, 67, 0.484);
+   border-radius: 40px;
+   box-shadow: 0 0 15px 10px rgba(71, 67, 67, 0.484);
+   width: 450px;
+   padding: 2rem;
+   margin-right: 4rem;
+  }
+
+  footer {
+    background-color: rgb(0 99 123);
+     display: flex; flex-direction: row; justify-content: center; align-items: center;
+     padding: 10px;
+      position: fixed;
+      bottom: 0;
+    width: 100%;
+    height: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+ol {
+    padding-left: 20px;
+    line-height: 2rem;
+    font-family: 'Times New Roman', Times, serif; font-size: 20px;
+}
+
+.weatherbox {
+   font-family: "Times New Roman", Times, serif; font-size: 20px;
+   font-style: bold;
+    padding: 2rem;
+    padding-left: 0rem;
+    width: 300px;
+   
+}
+
+.tooltip {
+    position: relative;
+}
+
+.tooltiptext {
+    display: none;
+    background-color: rgba(255, 255, 255, 0.67);
+    color: rgb(0, 0, 0);
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: absolute;
+    top: 30px;
+    z-index: 999;
+}
+
+.tooltip:hover .tooltiptext {
+    display: block;
+}
+
+.tooltiptext-footer {
+      white-space: nowrap;
+    display: none;
+    background-color: rgba(255, 255, 255, 0.67);
+    color: rgb(0, 0, 0);
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: absolute;
+    left: 120px;
+    top: -5px;
+    z-index: 999;
+}
+
+.tooltip:hover .tooltiptext-footer {
+    display: block;
+}
+
+.subfact-sights {
+    font-size: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+    line-height: 0.9rem;
+}
+
+
+.active {
+    background-color: none;
+    border-radius: 10px;
+    padding: 0px 5px;
+      box-shadow:none
+}
+
+.sight {
+    display: none;
+}
+
+.sight.active {
+    display: block;
+}
+
+.carousel {
+    
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+
+
+header {
+    background-color: rgb(0 99 123);
+     display: flex; flex-direction: row;
+     position: fixed;
+      top: 0;
+    width: 100%;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 200px;
+}
+
+.headline {
+    background-color: rgb(0 99 123);
+    color: rgb(206, 200, 200);
+    font-size: 20px;
+    font-family: 'times new roman', times, serif;
+    font-style: bold;
+    text-align: center;
+    padding: 1rem;
+    padding-left: 2rem;
+    line-height: 01.3;
+}
+
+.links {
+    background-color: rgb(0 99 123);
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding-right: 3rem;
+
+}
+
+.links a {
+    text-decoration: none;
+    color: rgb(206, 200, 200);
+    font-size: 20px;
+    
+}
+
+.headerimage {
+    background-color: rgb(0 99 123);
+   
+}
+
+section {
+    background-color: rgb(206, 200, 200);
+    display: flex;
+    flex-direction: row;
+   justify-content: center;
+    
+    gap: px;
+    padding: 5rem;
+        padding-top: 250px;
+        padding-bottom: 300px;
+
+   
+}
+
+
+
+leftheader {
+    font-size: 40px;
+    font-family: 'times new roman', times, serif;
+    font-style: bold;
+    color: rgb(0 99 123);
+    padding-bottom: 1rem;
+}
+
+  .introtext {
+    font-size: 20px;
+    font-family: 'times new roman', times, serif;
+    color: rgb(0, 0, 0);
+    width: 100%;
+  }
+
+  welcometext {
+   border: 5px solid rgba(71, 67, 67, 0.484);
+   border-radius: 40px;
+   box-shadow: 0 0 15px 10px rgba(71, 67, 67, 0.484);
+   width: 450px;
+   padding: 2rem;
+   margin-right: 4rem;
+  }
+
+  footer {
+    background-color: rgb(0 99 123);
+     display: flex; flex-direction: row; justify-content: center; align-items: center;
+     padding: 10px;
+      position: fixed;
+      bottom: 0;
+    width: 100%;
+    height: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+ol {
+    padding-left: 20px;
+    line-height: 2rem;
+    font-family: 'Times New Roman', Times, serif; font-size: 20px;
+}
+
+.weatherbox {
+   font-family: "Times New Roman", Times, serif; font-size: 20px;
+   font-style: bold;
+    padding: 2rem;
+    padding-left: 0rem;
+    width: 300px;
+   
+}
+
+.tooltip {
+    position: relative;
+}
+
+.tooltiptext {
+    display: none;
+    background-color: rgba(255, 255, 255, 0.67);
+    color: rgb(0, 0, 0);
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: absolute;
+    top: 30px;
+    z-index: 999;
+}
+
+.tooltip:hover .tooltiptext {
+    display: block;
+}
+
+.tooltiptext-footer {
+      white-space: nowrap;
+    display: none;
+    background-color: rgba(255, 255, 255, 0.67);
+    color: rgb(0, 0, 0);
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: absolute;
+    left: 120px;
+    top: -5px;
+    z-index: 999;
+}
+
+.tooltip:hover .tooltiptext-footer {
+    display: block;
+}
+
+.subfact-sights {
+    font-size: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+    line-height: 0.9rem;
+}
+
+
+.active {
+    background-color: none;
+    border-radius: 10px;
+    padding: 0px 5px;
+      box-shadow: none;
+}
+
+.sight {
+    display: none;
+}
+
+.sight.active {
+    display: block;
+}

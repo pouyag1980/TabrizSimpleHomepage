@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABRIZ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+<script>
+   fetch('header.html')
+    .then(response => response.text())
+    .then(data => {
+        document.getElementById('header').innerHTML = data;
+
+        const links = document.querySelectorAll('.links a');
+        links.forEach(link => {
+            if (link.href.includes(window.location.pathname)) {
+                link.classList.add('active');
+            }
+        });
+    });
+</script>
+
+    <section>
+        <welcometext>
+        
+        <leftheader>
+            Welcome
+        </leftheader>
+        <p class="introtext">
+            Welcome to Tabriz, a city rich in history and culture. Explore the vibrant bazaars, stunning architecture, and warm hospitality that make Tabriz a unique destination. Whether you're interested in ancient landmarks or modern attractions, Tabriz has something for everyone. Discover the charm of this city and create unforgettable memories.     
+        </p>
+        
+        </welcometext>
+        <p>
+            <img src="/images/GRAND_BAZAR_OF_TABRIZ.jpg" alt="Grand Bazaar of Tabriz" width="350px" height="auto"; >
+        </p>
+    </section>
+   <div id="footer"></div>
+<script>
+    fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer').innerHTML = data;
+        });
+</script>
+</body>
+</html>
